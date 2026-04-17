@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cstuu0iqjg6c7"]
+
+[ext_resource type="PackedScene" uid="uid://cxe4f8f8ft4i" path="res://main.tscn" id="1_ng46h"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ysems"]
+
+[node name="Node3D" type="Node3D" unique_id=78554495]
+
+[node name="Main" parent="." unique_id=1466451853 instance=ExtResource("1_ng46h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.609063, 0, -0.33687997)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1985628594]
+transform = Transform3D(99.992805, 0, 0, 0, 6.5360703, 0, 0, 0, 108.63188, 0, -1.7639861, 0)
+mesh = SubResource("PlaneMesh_ysems")
